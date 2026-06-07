@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# ai-customer-support
+AI Customer Support Automation System is a React + Vite + Tailwind CSS web app that simulates AI-powered customer support. It provides instant chat responses, modern UI, and smooth animations. Built for automation, lead generation, and 24/7 customer service with AI API integration.
+>>>>>>> f01505ddfdd83a84f65edb1f6184d1d1e307a57c
